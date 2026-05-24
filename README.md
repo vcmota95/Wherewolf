@@ -16,6 +16,24 @@ imports the `Game` class and renders the plain data it returns.
 
 ---
 
+## Generating the front end with Google AI Studio
+
+Upload these four files and paste the prompt from
+[`AI_STUDIO_PROMPT.md`](AI_STUDIO_PROMPT.md):
+
+| File | Purpose |
+|---|---|
+| `bundle/wherewolf-engine.js` | The whole engine in **one drop-in ES module** — no build step. `import { Game } from "./wherewolf-engine"`. |
+| `bundle/wherewolf-engine.d.ts` | TypeScript types for the bundle (autocomplete + safety). |
+| `data-export/botc-data.json` | All 72 character cards for rendering. |
+| `README.md` | This file — API + flow reference. |
+
+The prompt's first and most important instruction is **"use the engine, don't
+re-implement the rules"** — that's what keeps the generated app correct. Rebuild
+the bundle any time with `npm run bundle`.
+
+---
+
 ## What's implemented
 
 | Edition | Characters | Automation |
