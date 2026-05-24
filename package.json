@@ -1,0 +1,38 @@
+{
+  "name": "wherewolf-engine",
+  "version": "1.0.0",
+  "description": "A client-side TypeScript game engine for a digital Storyteller / Grimoire that runs Blood on the Clocktower (Trouble Brewing, Bad Moon Rising, Sects & Violets) on a single phone passed between players. Front-end agnostic, no server required.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "src"
+  ],
+  "scripts": {
+    "build": "tsc -p tsconfig.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "tsx src/tests/run.ts",
+    "dev": "tsx watch src/tests/run.ts"
+  },
+  "keywords": [
+    "blood-on-the-clocktower",
+    "botc",
+    "social-deduction",
+    "game-engine",
+    "storyteller",
+    "grimoire"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsx": "^4.19.2",
+    "typescript": "^5.6.3"
+  }
+}
